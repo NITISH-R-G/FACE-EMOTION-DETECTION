@@ -3,15 +3,15 @@
     "scripts"
   ],
   "files": [
-    "knowledge_graph.json",
-    "README.md",
     "requirements.txt",
     "repo_structure.json",
-    "scripts/knowledge_graph.py",
-    "scripts/diagram_generator.py",
-    "scripts/ai_docs_agent.py",
+    "knowledge_graph.json",
+    "README.md",
     "scripts/readme_generator.py",
-    "scripts/repo_analyzer.py"
+    "scripts/knowledge_graph.py",
+    "scripts/repo_analyzer.py",
+    "scripts/diagram_generator.py",
+    "scripts/ai_docs_agent.py"
   ],
   "languages": [
     "Python"
@@ -19,9 +19,9 @@
   "frameworks": [
     "FastAPI",
     "Express",
-    "React",
     "Flask",
-    "Django"
+    "Django",
+    "React"
   ],
   "env_vars": [
     "OPENAI_API_KEY"
