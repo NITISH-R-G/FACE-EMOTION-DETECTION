@@ -15,15 +15,15 @@ This repository is self-documenting. The structural analysis, diagrams, and READ
 
 ### Frameworks & Libraries
 
-- FastAPI
-
 - Express
 
 - Flask
 
-- Django
-
 - React
+
+- FastAPI
+
+- Django
 
 
 ## Repository Structure
