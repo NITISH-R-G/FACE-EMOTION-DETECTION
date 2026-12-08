@@ -17,11 +17,11 @@
     "Python"
   ],
   "frameworks": [
-    "Django",
     "React",
     "Flask",
     "Express",
-    "FastAPI"
+    "FastAPI",
+    "Django"
   ],
   "env_vars": [
     "OPENAI_API_KEY"

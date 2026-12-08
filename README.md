@@ -15,8 +15,6 @@ This repository is self-documenting. The structural analysis, diagrams, and READ
 
 ### Frameworks & Libraries
 
-- Django
-
 - React
 
 - Flask
@@ -24,6 +22,8 @@ This repository is self-documenting. The structural analysis, diagrams, and READ
 - Express
 
 - FastAPI
+
+- Django
 
 
 ## Repository Structure
