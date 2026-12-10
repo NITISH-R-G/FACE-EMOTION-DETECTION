@@ -17,10 +17,10 @@
     "Python"
   ],
   "frameworks": [
-    "Flask",
-    "Django",
-    "Express",
     "FastAPI",
+    "Express",
+    "Django",
+    "Flask",
     "React"
   ],
   "env_vars": [
