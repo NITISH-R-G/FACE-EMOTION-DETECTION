@@ -5,23 +5,23 @@
   "files": [
     "repo_structure.json",
     "README.md",
-    "requirements.txt",
     "knowledge_graph.json",
-    "scripts/repo_analyzer.py",
+    "requirements.txt",
     "scripts/ai_docs_agent.py",
     "scripts/diagram_generator.py",
+    "scripts/readme_generator.py",
     "scripts/knowledge_graph.py",
-    "scripts/readme_generator.py"
+    "scripts/repo_analyzer.py"
   ],
   "languages": [
     "Python"
   ],
   "frameworks": [
-    "Flask",
-    "Django",
+    "FastAPI",
     "Express",
+    "Flask",
     "React",
-    "FastAPI"
+    "Django"
   ],
   "env_vars": [
     "OPENAI_API_KEY"
