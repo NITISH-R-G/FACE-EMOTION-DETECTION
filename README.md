@@ -17,9 +17,9 @@ This repository is self-documenting. The structural analysis, diagrams, and READ
 
 - Express
 
-- React
-
 - Flask
+
+- React
 
 - Django
 
